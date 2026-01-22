@@ -85,7 +85,7 @@ This project showcases a modern **Agentic Workflow**, utilizing a suite of AI to
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/amandhillon22/quote_vault.git
+    git clone https://github.com/amandhillon22/QuoteVault-Flutter-App.git
     cd quote_vault
     ```
 
